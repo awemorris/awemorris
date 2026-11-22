@@ -11,6 +11,15 @@
     <td><a href="https://github.com/awemorris/AwesomePlan"><b>🤖 Awesome Plan</b></a><br><sub>Agentic Software Production Engineering</sub></td>
   </tr>
   <tr>
+    <th colspan="4" align="left">GUI Craftsmanship</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/awemorris/mikuterm"><b>🖥️ mikuterm</b></a><br><sub>SSH Terminal with X11 and File Transfer</sub></td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
     <th colspan="4" align="left">Retrospective and Sentimental Computing</th>
   </tr>
   <tr>
@@ -38,13 +47,13 @@
     <td><a href="https://github.com/awemorris/suika2"><b>⚙️ Suika2</b></a><br><sub>Archive: Visual novel engine</sub></td>
     <td><a href="https://github.com/awemorris/suika-studio-2004"><b>⚙️ Suika Studio 2004</b></a><br><sub>Archive: Visual novel tool (2004)</sub></td>
     <td><a href="https://github.com/awemorris/suika-studio-2002"><b>⚙️ Suika Studio 2002</b></a><br><sub>Archive: Visual novel tool (2002)</sub></td>
-    <td> </td>
+    <td>&nbsp;</td>
   </tr>
 </table>
 
 ## About
 
-- Name: Awe Morris (Ah-eh Moh-ree, Japanese: 森 あえ)
+- Name: Awe Morris (Ah-eh Moh-ree, Japanese: 森 アヱ)
 - Currently distracted by cooking and baking
 - My job? Hmm, I just spend my days doing whatever I like.
 - Neurodivergent (OE/ASD/ADHD) — which probably explains the rest.
@@ -77,24 +86,24 @@
     - Mail: awe@suika3.vn
 
 ### Things I've worked on, roughly in reverse order
-- 2026– — zedBSD: an operating system with advanced touch UI/UX
-- 2026– — lumiere-gpu: the first open-source modern GPU RTL
-- 2026– — sukuna-risc: yet another RISC-V implementation
-- 2026– — Suika3: a 2D game / visual novel engine that probably doesn't need to exist / My final hand-written work
-- 2025– — NPU: Designing an NPU and its compiler, ostensibly as a designer (R&D)
-- 2025– — Noct: a scripting language with hand-written multi-architecture JIT
-- 2024–2025 — PS5 BIOS: Something involving PlayStation boot firmware at SIE (R&D)
-- 2022–2024 — Satellite AI: Apparently I was the only one who didn't fall for the Russian spy (Researcher, NTT Labs with JAXA)
-- 2017–2024 — FPGA AI: FPGA stuff for AI, some Apache TVM patches (Researcher, NTT Labs)
-- 2015–2019 — Process Mining: told companies what they were doing wrong (Researcher, NTT Labs)
-- 2015 — Project Colombo: Sent to Sri Lanka to organize APSITT 2015
-- 2014 — Project HCMC: Sent to Vietnam to learn everything about software development (Engineer, NTT Labs)
-- 2012–2014 — Model-based Testing: Tried to make software testing less painful (Researcher, Software Production Engineering Project, NTT Labs)
-- 2010–2012 — Automatic Compiler Parallelization of Java: A dream tech though (Master's thesis at Waseda Univ)
-- 2006–2012 — Web crawlers of questionable ambitions (Sansan, Grooves, etc.)
-- 2004–2006 — Mobile apps back when phones had 10 keys (For Vodafone and SoftBank feature phones)
-- 2000–2004 — Some old freeware
-- 1996 — Got my first PC, got bored with N88-BASIC in three days, jumped straight to C
+- 2026– — OSS: [Lumiere GPU](https://github.com/awemorris/lumiere-gpu/): the first open-source synthesizable Verilog IP for a modern GPU
+- 2026– — OSS: [Sukuna Risc](https://github.com/awemorris/sukuna-risc): yet another RISC-V implementation with SMT
+- 2026– — OSS: [zedBSD](https://github.com/awemorris/zedBSD): an operating system with advanced touch UI/UX
+- 2026– — OSS: [Suika3](https://github.com/awemorris/suika3): a 2D game / visual novel engine that probably doesn't need to exist / My final hand-written work
+- 2025– — OSS: [Noct](https://github.com/awemorris/NoctLang): a scripting language with hand-written multi-architecture JIT
+- 2025– — Work: Designing an NPU and its compiler, ostensibly as a designer (Current company is a secret!)
+- 2024–2025 — Work: PlayStation 5 boot firmware (Sony Interactive Entertainment)
+- 2022–2024 — Work: JAXA Satellite AI (NTT Labs)
+- 2017–2024 — Work: FPGA AI: FPGA stuff for AI, some Apache TVM patches (NTT Labs)
+- 2015–2019 — Work: Process Mining: told companies what they were doing wrong (NTT Labs)
+- 2015 — Work: Sent to Sri Lanka to organize APSITT 2015 (NTT Labs)
+- 2014 — Work: Sent to Vietnam to learn offshore development (NTT Labs)
+- 2012–2014 — Work: Model-based Testing: Tried to make software testing less painful (NTT Labs)
+- 2010–2012 — Academic: Automatic Compiler Parallelization of Java: A dream tech though (Master's thesis at Waseda Univ)
+- 2006–2012 — Part-time: Web crawlers of questionable ambitions (Mitsui Ventures, Sansan, Grooves, etc.)
+- 2005–2006 — Part-time: Mobile apps back when phones had 10 keys (For [Vodafone and SoftBank feature phones](https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%8B%E3%83%81%E3%83%A3%E3%83%83%E3%83%88))
+- 2004 — Part-time: Qualcomm BREW / au EZ Appli, DoCoMo DoJa / i-appli (Jorudan)
+- 2002–2003 — High School: [Suika Studio](https://github.com/awemorris/suika-studio-2004) and some old freeware
 
 ### Spoiler
 - Born in a poor fisherman's village in Japan, weeds around house were also food
