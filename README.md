@@ -15,7 +15,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/awemorris/mikuterm"><b>🖥️ mikuterm</b></a><br><sub>SSH Terminal with X11 and File Transfer</sub></td>
-    <td>&nbsp;</td>
+    <td><a href="https://github.com/awemorris/bro-got-free"><b>🖥️ Bro Got Free</b></a><br><sub>Experimental Web browser(not working)</sub></td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
