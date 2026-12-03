@@ -76,8 +76,7 @@
     - British: Scones, I throw a tea party when guests come over, I like Wedgwood ware and Fortnum & Mason leaf
     - Fun fact: I can easily recreate any restaurant dish just from memory lol
 - 📫 Contact
-    - Discord: awemorris
-    - Mail: awe@suika3.vn
+    - Mail: awe@noctvm.io
 
 ### Things I've worked on, roughly in reverse order
 - 2026– — OSS: [Lumiere GPU](https://github.com/awemorris/lumiere-gpu/): the first open-source synthesizable Verilog IP for a modern GPU
