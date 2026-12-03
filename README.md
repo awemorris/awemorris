@@ -43,12 +43,6 @@
     <td><a href="https://github.com/awemorris/StratoHAL"><b>🎨 StratoHAL</b></a><br><sub>Game HAL</sub></td>
     <td><a href="https://github.com/awemorris/NoctLang"><b>🌙 NoctLang</b></a><br><sub>The Noct programming language</sub></td>
   </tr>
-  <tr>
-    <td><a href="https://github.com/awemorris/suika2"><b>⚙️ Suika2</b></a><br><sub>Archive: Visual novel engine</sub></td>
-    <td><a href="https://github.com/awemorris/suika-studio-2004"><b>⚙️ Suika Studio 2004</b></a><br><sub>Archive: Visual novel tool (2004)</sub></td>
-    <td><a href="https://github.com/awemorris/suika-studio-2002"><b>⚙️ Suika Studio 2002</b></a><br><sub>Archive: Visual novel tool (2002)</sub></td>
-    <td>&nbsp;</td>
-  </tr>
 </table>
 
 ## About
