@@ -15,7 +15,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/awemorris/mikuterm"><b>🖥️ mikuterm</b></a><br><sub>SSH Terminal with X11 and File Transfer</sub></td>
-    <td><a href="https://github.com/awemorris/mikuscape"><b>🧭 Mikuscape///</b></a><br><sub>Web Browser for Low-power SoCs</sub></td>
+    <td><a href="https://github.com/awemorris/mikuscape"><b>🧭 Mikuscape</b></a><br><sub>Web Browser for Low-power SoCs</sub></td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
