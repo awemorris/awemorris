@@ -6,21 +6,30 @@
   </tr>
   <tr>
     <td><a href="https://github.com/awemorris/zedBSD"><b>🖥️ zedBSD & Keiland</b></a><br><sub>POSIX.1-2024 OS & Desktop</sub></td>
-    <td><a href="https://github.com/awemorris/lumiere-gpu"><b>⚡ Lumiere GPU</b></a><br><sub>Vulkan-class GPU RTL</sub></td>
-    <td><a href="https://github.com/awemorris/sukuna-risc"><b>🧠 Sukuna RISC</b></a><br><sub>RV64G RTL, 3-way SMT</sub></td>
-    <td><a href="https://github.com/awemorris/AwesomePlan"><b>🤖 Awesome Plan</b></a><br><sub>Agentic Software Production Engineering</sub></td>
+    <td><a href="https://github.com/awemorris/lumiere-gpu"><b>⚡ Lumiere GPU</b></a><br><sub>Vulkan 1.3 GPU RTL & Drivers</sub></td>
+    <td><a href="https://github.com/awemorris/sukuna-risc"><b>🧠 Sukuna RISC</b></a><br><sub>Low-power RISC-V 64, 3-way SMT</sub></td>
+    <td>&nbsp;</td>
   </tr>
   <tr>
-    <th colspan="4" align="left">GUI Craftsmanship</th>
+    <th colspan="4" align="left">AI-assisted Development Methodology</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/awemorris/mikuterm"><b>🖥️ mikuterm</b></a><br><sub>SSH Terminal with X11 and File Transfer</sub></td>
-    <td><a href="https://github.com/awemorris/mikuscape"><b>🧭 Mikuscape</b></a><br><sub>Web Browser for Low-power SoCs</sub></td>
+    <td><a href="https://github.com/awemorris/awesome-orchestration"><b>🤖 Awesome Orchestration</b></a><br><sub>Agentic SW/HW Production Engineering</sub></td>
+    <td><a href="https://github.com/awemorris/awesome-hardware-workflow"><b>🤖 Awesome Hardware Workflow</b></a><br><sub>Agentic LSI Design Methodology</sub></td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
   <tr>
-    <th colspan="4" align="left">Retrospective and Sentimental Computing</th>
+    <th colspan="4" align="left">App Craftsmanship</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/awemorris/mikuscape"><b>🧭 Mikuscape</b></a><br><sub>Web Browser for Low-power Computers</sub></td>
+    <td><a href="https://github.com/awemorris/mikuterm"><b>🖥️ MikuTerm</b></a><br><sub>SSH Terminal with X11 and File Transfer</sub></td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <th colspan="4" align="left">Retro (-spective and Sentimental Feelings) </th>
   </tr>
   <tr>
     <td><a href="https://github.com/awemorris/qemu-pc98"><b>⚙️ qemu-pc98</b></a><br><sub>QEMU fork for PC-9800</sub></td>
@@ -38,10 +47,10 @@
     <th colspan="4" align="left">What If Visual Novels Bloomed in the 22nd Century?</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/awemorris/suika3"><b>🍉 Suika3</b></a><br><sub>Portable VN engine</sub></td>
-    <td><a href="https://github.com/awemorris/PlayfieldEngine"><b>🎮 PlayfieldEngine</b></a><br><sub>2D game foundation</sub></td>
-    <td><a href="https://github.com/awemorris/StratoHAL"><b>🎨 StratoHAL</b></a><br><sub>Game HAL</sub></td>
-    <td><a href="https://github.com/awemorris/NoctLang"><b>🌙 NoctLang</b></a><br><sub>The Noct programming language</sub></td>
+    <td><a href="https://github.com/awemorris/suika3"><b>🍉 Suika3</b></a><br><sub>Portable VN engine [Handwritten]</sub></td>
+    <td><a href="https://github.com/awemorris/PlayfieldEngine"><b>🎮 PlayfieldEngine</b></a><br><sub>2D game foundation [Handwritten]</sub></td>
+    <td><a href="https://github.com/awemorris/StratoHAL"><b>🎨 StratoHAL</b></a><br><sub>Game HAL [Handwritten]</sub></td>
+    <td><a href="https://github.com/awemorris/NoctLang"><b>🌙 NoctLang</b></a><br><sub>The Noct programming language [Handwritten]</sub></td>
   </tr>
 </table>
 
