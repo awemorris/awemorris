@@ -7,7 +7,7 @@
   <tr>
     <td><a href="https://github.com/awemorris/zedBSD"><b>🖥️ zedBSD & Keiland</b></a><br><sub>POSIX.1-2024 OS & Desktop</sub></td>
     <td><a href="https://github.com/awemorris/lumiere-gpu"><b>⚡ Lumiere GPU</b></a><br><sub>Vulkan 1.3 GPU RTL & Drivers</sub></td>
-    <td><a href="https://github.com/awemorris/sukuna-risc"><b>🧠 Sukuna RISC</b></a><br><sub>Low-power RISC-V 64, 3-way SMT</sub></td>
+    <td><a href="https://github.com/awemorris/sukuna-risc"><b>🧠 Sukuna RISC</b></a><br><sub>Low-power RISC-V/3-SMT</sub></td>
     <td>&nbsp;</td>
   </tr>
   <tr>
