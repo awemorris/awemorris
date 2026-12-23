@@ -15,7 +15,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/awemorris/awesome-orchestration"><b>🤖 Awesome Orchestration</b></a><br><sub>Agentic SW/HW Production Engineering</sub></td>
-    <td><a href="https://github.com/awemorris/awesome-hardware-workflow"><b>🤖 Awesome Hardware Workflow</b></a><br><sub>Agentic LSI Design Methodology</sub></td>
+    <td><a href="https://github.com/awemorris/awesome-lsi"><b>🤖 Awesome LSI</b></a><br><sub>Agentic LSI Design Methodology</sub></td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
