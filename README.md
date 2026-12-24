@@ -5,26 +5,65 @@
     <th colspan="4" align="left">Future of Computing</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/awemorris/zedBSD"><b>🖥️ zedBSD & Keiland</b></a><br><sub>POSIX.1-2024 OS & Desktop</sub></td>
-    <td><a href="https://github.com/awemorris/lumiere-gpu"><b>⚡ Lumiere GPU</b></a><br><sub>Vulkan 1.3 GPU RTL & Drivers</sub></td>
-    <td><a href="https://github.com/awemorris/sukuna-risc"><b>🧠 Sukuna RISC</b></a><br><sub>Low-power RISC-V/3-SMT</sub></td>
+    <td>
+      <a href="https://github.com/awemorris/zedBSD">🖥️ <b>zedBSD & Keiland</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/zedBSD?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/zedBSD?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>POSIX.1-2024 OS & Desktop</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/lumiere-gpu">⚡ <b>Lumiere GPU</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/lumiere-gpu?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/lumiere-gpu?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>Vulkan 1.3 GPU RTL & Drivers</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/sukuna-risc">🧠 <b>Sukuna RISC</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/sukuna-risc?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/sukuna-risc?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>Low-power SMT RISC-V</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/moonphaser-soc">🧠 <b>Moonphaser SoCC</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/moonphaser-soc?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/moonphaser-soc?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>Low-power RISC-V Desktop SoC</sub>
+    </td>
+  </tr>
+  <tr>
+    <th colspan="4" align="left">App Craftsmanship</th>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/awemorris/mikuscape"><b>🧭 Mikuscape</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/mikuscape?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/mikuscape?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>Web Browser for Low-power Computers</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/mikuterm"><b>🖥️ MikuTerm</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/mikuterm?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/mikuterm?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>SSH Terminal with X11 and File Transfer</sub>
+    </td>
+    <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
   <tr>
     <th colspan="4" align="left">AI-assisted Development Methodology</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/awemorris/awesome-orchestration"><b>🤖 Awesome Orchestration</b></a><br><sub>Agentic SW/HW Production</sub></td>
-    <td><a href="https://github.com/awemorris/awesome-lsi"><b>🤖 Awesome LSI</b></a><br><sub>Agentic LSI Design Methodology</sub></td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <th colspan="4" align="left">App Craftsmanship</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/awemorris/mikuscape"><b>🧭 Mikuscape</b></a><br><sub>Web Browser for Low-power Computers</sub></td>
-    <td><a href="https://github.com/awemorris/mikuterm"><b>🖥️ MikuTerm</b></a><br><sub>SSH Terminal with X11 and File Transfer</sub></td>
+    <td>
+      <a href="https://github.com/awemorris/awesome-orchestration"><b>🤖 Awesome Orchestration</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/awesome-orchestration?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/awesome-orchestration?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>Agentic SW/HW Production</sub>
+    </td>
+    <td><a href="https://github.com/awemorris/awesome-lsi"><b>🤖 Awesome LSI</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/awesome-lsi?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/awesome-lsi?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>Agentic LSI Design Methodology</sub>
+    </td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
@@ -32,31 +71,89 @@
     <th colspan="4" align="left">Retro (-spective and Sentimental Feelings) </th>
   </tr>
   <tr>
-    <td><a href="https://github.com/awemorris/qemu-pc98"><b>⚙️ qemu-pc98</b></a><br><sub>QEMU fork for PC-9800</sub></td>
-    <td><a href="https://github.com/awemorris/linux-pc98"><b>🐧 linux-pc98</b></a><br><sub>Linux 7.x kernel and userland for PC-9800</sub></td>
-    <td><a href="https://github.com/awemorris/freebsd-src-pc98"><b>😈 freebsd-src-pc98</b></a><br><sub>FreeBSD 15 for PC-9800</sub></td>
-    <td><a href="https://github.com/awemorris/mirai98"><b>💽 Mirai98</b></a><br><sub>USB-bootable PC-9800 Virtualization Server</sub></td>
+    <td>
+      <a href="https://github.com/awemorris/qemu-pc98"><b>⚙️ qemu-pc98</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/qemu-pc98?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/qemu-pc98?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>QEMU fork for PC-9800</sub>
+    </td>
+    <td><a href="https://github.com/awemorris/linux-pc98"><b>🐧 linux-pc98</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/linux-pc98?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/linux-pc98?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>Linux 7.x kernel and userland for PC-9800</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/freebsd-src-pc98"><b>😈 freebsd-src-pc98</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/freebsd-src-pc98?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/freebsd-src-pc98?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>FreeBSD 15 for PC-9800</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/mirai98"><b>💽 Mirai98</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/mirai98?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/mirai98?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>USB-bootable PC-9800 Virtualization Server</sub>
+    </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/awemorris/debian-i486"><b>🌀 debian-i486</b></a><br><sub>Debian 13 packages for i486</sub></td>
-    <td><a href="https://github.com/awemorris/glibc-i386"><b>⚙️ glibc-i386</b></a><br><sub>glibc tuned for i386</sub></td>
-    <td><a href="https://github.com/awemorris/musl-i386"><b>⚙️ musl-i386</b></a><br><sub>musl libc tuned for i386</sub></td>
-    <td><a href="https://github.com/awemorris/gcc-i386"><b>⚙️ gcc-i386</b></a><br><sub>GCC toolchain tuned for i386</sub></td>
+    <td>
+      <a href="https://github.com/awemorris/debian-i486"><b>🌀 debian-i486</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/debian-i486?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/debian-i486?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>Debian 13 packages for i486</sub>
+    </td>
+    <td><a href="https://github.com/awemorris/glibc-i386"><b>⚙️ glibc-i386</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/glibc-i386?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/glibc-i386?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>glibc tuned for i386</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/musl-i386"><b>⚙️ musl-i386</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/musl-i386?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/musl-i386?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>musl libc tuned for i386</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/gcc-i386"><b>⚙️ gcc-i386</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/gcc-i386?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/gcc-i386?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>GCC toolchain tuned for i386</sub>
+    </td>
   </tr>
   <tr>
     <th colspan="4" align="left">What If Visual Novels Bloomed in the 22nd Century?</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/awemorris/suika3"><b>🍉 Suika3</b></a><br><sub>Portable VN engine [Handwritten]</sub></td>
-    <td><a href="https://github.com/awemorris/PlayfieldEngine"><b>🎮 PlayfieldEngine</b></a><br><sub>2D game foundation [Handwritten]</sub></td>
-    <td><a href="https://github.com/awemorris/StratoHAL"><b>🎨 StratoHAL</b></a><br><sub>Game HAL [Handwritten]</sub></td>
-    <td><a href="https://github.com/awemorris/NoctLang"><b>🌙 NoctLang</b></a><br><sub>The Noct programming language [Handwritten]</sub></td>
+    <td>
+      <a href="https://github.com/awemorris/suika3"><b>🍉 Suika3</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/suika3?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/suika3?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>Portable VN engine [Handwritten]</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/PlayfieldEngine"><b>🎮 PlayfieldEngine</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/PlayfieldEngine?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/PlayfieldEngine?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>2D game foundation [Handwritten]</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/StratoHAL"><b>🎨 StratoHAL</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/StratoHAL?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/zedBSD?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>Game HAL [Handwritten]</sub>
+    </td>
+    <td>
+      <a href="https://github.com/awemorris/NoctLang"><b>🌙 NoctLang</b></a><br>
+      <img src="https://img.shields.io/github/stars/awemorris/NoctLang?style=flat&label=%E2%AD%90">
+      <img src="https://img.shields.io/github/forks/awemorris/NoctLang?style=flat&label=%F0%9F%8D%B4"><br>
+      <sub>The Noct programming language [Handwritten]</sub>
+    </td>
   </tr>
 </table>
 
 ## About
 
-- Name: Awe Morris (Ah-eh Moh-ree, Japanese: 森 アヱ)
+- Name: Awe Morris (Ah-eh Moh-ree, Japanese: 森 あえ)
 - Currently distracted by cooking and baking
 - My job? Hmm, I just spend my days doing whatever I like.
 - Neurodivergent (OE/ASD/ADHD) — which probably explains the rest.
