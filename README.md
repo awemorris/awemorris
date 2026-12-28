@@ -139,7 +139,7 @@
     <td>
       <a href="https://github.com/awemorris/StratoHAL"><b>🎨 StratoHAL</b></a><br>
       <img src="https://img.shields.io/github/stars/awemorris/StratoHAL?style=flat&label=%E2%AD%90">
-      <img src="https://img.shields.io/github/forks/awemorris/zedBSD?style=flat&label=%F0%9F%8D%B4"><br>
+      <img src="https://img.shields.io/github/forks/awemorris/StratoHAL?style=flat&label=%F0%9F%8D%B4"><br>
       <sub>Game HAL [Handwritten]</sub>
     </td>
     <td>
