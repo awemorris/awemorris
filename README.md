@@ -185,6 +185,8 @@
     - Mail: awe@noctvm.io
 
 ### Things I've worked on, roughly in reverse order
+- 2026– — OSS: [Moonphaser SoC](https://github.com/awemorris/moonphaser-soc/): an open-source SoC RTL for zedBSD (also runs Linux)
+- 2026– — OSS: [Ravenwoods NPU](https://github.com/awemorris/ravenwoods-npu/): Transformer acceleration add-on to Lumiere GPU
 - 2026– — OSS: [Lumiere GPU](https://github.com/awemorris/lumiere-gpu/): the first open-source synthesizable Verilog IP for a modern GPU
 - 2026– — OSS: [Sukuna Risc](https://github.com/awemorris/sukuna-risc): yet another RISC-V implementation with SMT
 - 2026– — OSS: [zedBSD](https://github.com/awemorris/zedBSD): an operating system with advanced touch UI/UX
