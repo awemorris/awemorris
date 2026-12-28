@@ -21,7 +21,7 @@
       <a href="https://github.com/awemorris/sukuna-risc">🧠 <b>Sukuna RISC</b></a><br>
       <img src="https://img.shields.io/github/stars/awemorris/sukuna-risc?style=flat&label=%E2%AD%90">
       <img src="https://img.shields.io/github/forks/awemorris/sukuna-risc?style=flat&label=%F0%9F%8D%B4"><br>
-      <sub>Low-power SMT RISC-V</sub>
+      <sub>Low-power multi-core RISC-V 64</sub>
     </td>
     <td>
       <a href="https://github.com/awemorris/moonphaser-soc">🧠 <b>Moonphaser SoC</b></a><br>
